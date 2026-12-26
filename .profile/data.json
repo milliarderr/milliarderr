@@ -1,5 +1,5 @@
 {
- "key": "dac3602c",
+ "key": "7af127cb",
  "stars": 0,
  "contributions": 41,
  "repos": 3,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
